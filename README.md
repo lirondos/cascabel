@@ -3,8 +3,8 @@
 **Span profiling and fine-grained error analysis for NER and span-labeling datasets and models.**
 
 cascabel stands for **ChAracterizing Spans for SequenCe lABELing**. It
-implements the span dimensions and error analysis introduced in
-[Álvarez-Mellado & Gonzalo (2024)](http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6613)
+implements the span dimensions and error analysis described in
+[Álvarez-Mellado (2026)](https://arxiv.org/abs/2612.09226)
 (see [Citing](#citing)).
 
 A single F1 score tells you *how much* your model fails — cascabel tells you
@@ -195,22 +195,22 @@ evaluation.
 
 ## Citing
 
-If you use cascabel in your research, please cite the paper that introduced
+If you use cascabel in your research, please cite the paper that describes
 the span dimensions and error analysis this library implements:
 
-> Elena Álvarez-Mellado and Julio Gonzalo. 2024. *Characterizing Spans for
-> Sequence Labeling: A Case on Anglicism Detection.* Procesamiento del
-> Lenguaje Natural, 73, 235–246.
+> Elena Álvarez-Mellado. 2026. *Imperio Argentina no es un nombre de PER. An
+> analysis of spans in Spanish NER datasets.* arXiv preprint arXiv:2612.09226.
 
 ```bibtex
-@article{alvarez-mellado-gonzalo-2024-characterizing,
-    title   = {Characterizing Spans for Sequence Labeling: A Case on Anglicism Detection},
-    author  = {{\'A}lvarez-Mellado, Elena and Gonzalo, Julio},
-    journal = {Procesamiento del Lenguaje Natural},
-    volume  = {73},
-    pages   = {235--246},
-    year    = {2024},
-    url     = {http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6613}
+@misc{alvarez-mellado-2026-imperio,
+    title         = {{Imperio Argentina} no es un nombre de {PER}. An analysis of spans in {S}panish {NER} datasets},
+    author        = {{\'A}lvarez-Mellado, Elena},
+    year          = {2026},
+    eprint        = {2612.09226},
+    archivePrefix = {arXiv},
+    primaryClass  = {cs.CL},
+    doi           = {10.48550/arXiv.2612.09226},
+    url           = {https://arxiv.org/abs/2612.09226}
 }
 ```
 
